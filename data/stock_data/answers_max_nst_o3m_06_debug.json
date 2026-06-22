@@ -1,0 +1,154 @@
+{
+  "questions": [
+    {
+      "question_text": "中芯国际在晶圆制造行业中的地位如何？其服务范围和全球布局是怎样的？",
+      "kind": "string",
+      "value": "```\n{\n  \"step_by_step_analysis\": \"1. 问题询问中芯国际在晶圆制造行业中的地位，以及其服务范围和全球布局。\\n2. 根据第1页内容，中芯国际是世界领先的集成电路晶圆代工企业之一，大陆第一大晶圆加工厂，仅次于台积电和三星电子，说明其在国内和全球均处于领先地位。\\n3. 第1页还提到，中芯国际提供8英寸和12英寸晶圆代工与技术服务，服务范围覆盖全球，包括设计、标准单元库、EDA工具提供商、封装测试厂商、设备材料供应商等上下游企业。\\n4. 全球布局方面，第1页指出中芯国际在美国、欧洲、日本、中国台湾设立多处营销办事处，呈现全球化态势；第5页进一步说明其生产基地分布在上海、天津、深圳、北京四地，拥有国内产线共计10条。\\n5. 综合来看，中芯国际不仅在国内市场占据主导地位，在全球范围内也具有重要影响力，且业务覆盖广泛并具备全球化服务能力。\",\n  \"reasoning_summary\": \"中芯国际是全球领先的晶圆代工企业之一，大陆第一大厂，仅次于台积电和三星。其服务涵盖8英寸和12英寸晶圆代工及技术服务，并在全球设有营销办事处，生产基地遍布上海、天津、深圳、北京，体现其全球化布局和服务能力。\",\n  \"relevant_pages\": [1, 5],\n  \"final_answer\": \"中芯国际是世界领先的集成电路晶圆代工企业之一，中国大陆第一大晶圆加工厂，仅次于台积电和三星电子。其服务范围覆盖8英寸和12英寸晶圆代工与技术服务，与全球众多设计、封装测试、设备材料供应商建立紧密合作关系。全球布局方面，公司在美、欧、日、台等地设有营销办事处，生产基地分布于上海、天津、深圳、北京四地。\"\n}\n```",
+      "references": [
+        {
+          "pdf_sha1": "stock_10001",
+          "page_index": 5
+        },
+        {
+          "pdf_sha1": "stock_10001",
+          "page_index": 22
+        }
+      ],
+      "answer_details": {
+        "$ref": "#/answer_details/0"
+      }
+    },
+    {
+      "question_text": "半导体行业有哪些关键特性，这些特性如何助力中芯国际发展？",
+      "kind": "string",
+      "value": null,
+      "references": [],
+      "error": "UnicodeEncodeError: 'gbk' codec can't encode character '\\u25fc' in position 328: illegal multibyte sequence",
+      "answer_details": {
+        "$ref": "#/answer_details/1"
+      }
+    },
+    {
+      "question_text": "中芯国际的营收和利润情况近期有何变化？影响因素是什么？",
+      "kind": "string",
+      "value": "```\n{\n  \"step_by_step_analysis\": \"1. 问题询问中芯国际近期营收和利润的变化情况及其影响因素。需从年报中提取2023-2024年数据及分析。\\n\\n2. 营收方面：\\n   - 根据page 6，2023年营收为577.96亿元（2024A），同比增长27.7%；\\n   - 2024年营收增长显著，但2023年因行业库存高企、去库存缓慢等因素导致产能利用率下降（从92.10%降至68.10%）。\\n\\n3. 利润方面：\\n   - 归母净利润在2023年下滑（从2022年的121.33亿元降至2023年约36.99亿元，同比下降23.3%）；\\n   - 2024年利润回升，预计2025年归母净利润达56.82亿元（同比增长53.62%）。\\n\\n4. 影响因素：\\n   - 短期承压原因：竞争加剧、行业巨头降价抢占市场、国产芯片企业逆周期扩张、晶圆平均单价下降（2024年6639元/片，较2023年下降4.71%）；\\n   - 长期向好趋势：人工智能、工业自动化、智能汽车需求拉动；成熟制程芯片短缺预期（S&P Global预测2025年全球40nm及以上芯片短缺）；产能利用率提升（2024年Q4达85.50%）。\\n\\n5. 综合来看，短期受行业周期性波动影响，但长期受益于国产替代、技术突破和市场需求复苏。\",\n  \"reasoning_summary\": \"2023年营收增长但利润下滑，主要因行业去库存压力和竞争加剧；2024年营收持续增长，利润逐步恢复，得益于产能利用率提升和下游需求回暖。\",\n  \"relevant_pages\": [6, 7, 8, 22],\n  \"final_answer\": \"中芯国际近期营收保持增长，2024年营收达577.96亿元，同比增长27.7%；利润在2023年承压下滑，2024年逐步恢复。影响因素包括：短期因行业库存高企、竞争加剧、晶圆均价下降导致利润下滑；长期受益于AI、工业自动化、智能汽车等需求拉动，以及成熟制程芯片短缺预期和产能利用率提升。\"\n}\n```",
+      "references": [
+        {
+          "pdf_sha1": "stock_10001",
+          "page_index": 26
+        },
+        {
+          "pdf_sha1": "stock_10001",
+          "page_index": 6
+        }
+      ],
+      "answer_details": {
+        "$ref": "#/answer_details/2"
+      }
+    },
+    {
+      "question_text": "中芯国际的收入结构有何变化？尤其是在中国大陆和北美市场的表现如何？",
+      "kind": "string",
+      "value": "```\n{\n  \"step_by_step_analysis\": \"1. 问题询问中芯国际的收入结构变化，特别是中国大陆和北美市场的表现。\\n2. 根据页面7的内容，收入结构的变化体现在中国大陆及香港与北美市场的销售比例呈现显著的反向运动趋势。\\n3. 数据显示：2018-2024年期间，中国大陆及香港的销售比例从57.86%提升至83.65%，而北美市场营收占比则由30.96%下降至12.22%。\\n4. 到2024年全年，两大区域的销售份额差扩大至71.43个百分点，表明中国芯片自产自用趋势明显。\\n5. 这些数据直接回答了问题中关于收入结构变化的具体表现。\",\n  \"reasoning_summary\": \"页面7明确指出中国大陆及香港市场销售占比大幅提升，而北美市场占比大幅下降，且2024年两者差距达71.43个百分点，说明收入结构已发生显著变化。\",\n  \"relevant_pages\": [7],\n  \"final_answer\": \"中芯国际的收入结构在2018-2024年间发生了显著变化：中国大陆及香港的销售比例从57.86%提升至83.65%，而北美市场的营收占比则从30.96%下降至12.22%。到2024年，两大区域的销售份额差扩大至71.43个百分点，显示出中国芯片自产自用趋势不可阻挡。\"\n}\n```",
+      "references": [
+        {
+          "pdf_sha1": "stock_10001",
+          "page_index": 7
+        },
+        {
+          "pdf_sha1": "stock_10001",
+          "page_index": 6
+        }
+      ],
+      "answer_details": {
+        "$ref": "#/answer_details/3"
+      }
+    },
+    {
+      "question_text": "美国对中国半导体产业的限制政策对中芯国际有何影响？中芯国际如何应对？",
+      "kind": "string",
+      "value": "```\n{\n  \"step_by_step_analysis\": \"1. 问题聚焦于美国对中国半导体产业的限制政策对中芯国际的影响，以及中芯国际的应对策略。\\n2. 根据检索到的内容：\\n   - 在第15页明确指出，2020年12月美国将中芯国际列入‘实体清单’，限制其获取美国关键技术，这直接冲击了中芯国际依赖美国设备、配件和原材料的供应链。\\n   - 第21页提到，中芯国际在2020年后产能爬坡速率进一步提升，说明其在外部压力下仍保持扩张节奏。\\n   - 第22页显示，尽管面临行业周期性波动（如2023年产能利用率下滑至68.1%），但中芯通过切入新客户、地缘政治带来的供应链变化等策略，使2024年Q4产能利用率回升至85.5%。\\n   - 第24页提到，中芯正在推进多个12英寸晶圆厂项目（如北京、上海、深圳），资本开支持续投入，表明其通过技术升级和产能布局来增强自主能力。\\n   - 第14页指出，美国封锁加剧反而加速了中国本土半导体企业的成长，推动国产替代趋势，中芯作为大陆龙头受益于此。\\n3. 综合来看，美国限制政策短期内造成供应链中断风险，但中芯通过多策略应对（如产能爬坡、客户结构优化、技术平台多元化、资本投入）实现了逆势增长。\\n4. 因此，影响是双重的：短期压力与长期机遇并存；应对策略体现为技术自立、产能扩张和市场多元化。\",\n  \"reasoning_summary\": \"美国限制政策导致中芯国际面临供应链中断风险，但公司通过产能爬坡、客户结构调整、技术平台多元化及资本投入实现逆势增长，同时受益于国产替代趋势。\",\n  \"relevant_pages\": [15, 21, 22, 24, 14],\n  \"final_answer\": \"美国对中国半导体产业的限制政策对中芯国际造成了供应链中断风险，尤其是2020年12月被列入‘实体清单’后，获取美国技术和设备受限。然而，中芯国际通过多项策略应对：一是持续推进产能爬坡，2024年折合8英寸总产能达94.76万片/月；二是优化客户结构，利用地缘政治带来的供应链切割机会获得新需求，2024年Q4产能利用率回升至85.5%；三是加大资本开支投入，建设北京、上海、深圳等地的12英寸晶圆厂，提升技术自主性和产品附加值；四是受益于国产替代趋势，中国大陆市场营收占比从2018年的57.86%升至2024年的83.65%，形成稳定增长基础。\"\n}\n```",
+      "references": [
+        {
+          "pdf_sha1": "stock_10001",
+          "page_index": 21
+        },
+        {
+          "pdf_sha1": "stock_10001",
+          "page_index": 6
+        }
+      ],
+      "answer_details": {
+        "$ref": "#/answer_details/4"
+      }
+    }
+  ],
+  "answer_details": [
+    {
+      "step_by_step_analysis": "",
+      "reasoning_summary": "",
+      "relevant_pages": [
+        5,
+        22
+      ],
+      "response_data": {
+        "model": "qwen-turbo-latest",
+        "input_tokens": null,
+        "output_tokens": null
+      },
+      "self": "#/answer_details/0"
+    },
+    {
+      "error_traceback": "Traceback (most recent call last):\n  File \"D:\\学习\\AI大模型应用第22期\\11-项目实战：企业知识库\\RAG-zyh\\src\\questions_processing.py\", line 286, in _process_single_question\n    answer_dict = self.process_question(question_text, schema)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\学习\\AI大模型应用第22期\\11-项目实战：企业知识库\\RAG-zyh\\src\\questions_processing.py\", line 200, in process_question\n    answer_dict = self.get_answer_for_company(company_name=company_name, question=question, schema=schema)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\学习\\AI大模型应用第22期\\11-项目实战：企业知识库\\RAG-zyh\\src\\questions_processing.py\", line 154, in get_answer_for_company\n    answer_dict = self.openai_processor.get_answer_from_rag_context(\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\学习\\AI大模型应用第22期\\11-项目实战：企业知识库\\RAG-zyh\\src\\api_requests.py\", line 419, in get_answer_from_rag_context\n    answer_dict = self.processor.send_message(\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\学习\\AI大模型应用第22期\\11-项目实战：企业知识库\\RAG-zyh\\src\\api_requests.py\", line 686, in send_message\n    print('response=', response)\nUnicodeEncodeError: 'gbk' codec can't encode character '\\u25fc' in position 328: illegal multibyte sequence\n",
+      "self": "#/answer_details/1"
+    },
+    {
+      "step_by_step_analysis": "",
+      "reasoning_summary": "",
+      "relevant_pages": [
+        26,
+        6
+      ],
+      "response_data": {
+        "model": "qwen-turbo-latest",
+        "input_tokens": null,
+        "output_tokens": null
+      },
+      "self": "#/answer_details/2"
+    },
+    {
+      "step_by_step_analysis": "",
+      "reasoning_summary": "",
+      "relevant_pages": [
+        7,
+        6
+      ],
+      "response_data": {
+        "model": "qwen-turbo-latest",
+        "input_tokens": null,
+        "output_tokens": null
+      },
+      "self": "#/answer_details/3"
+    },
+    {
+      "step_by_step_analysis": "",
+      "reasoning_summary": "",
+      "relevant_pages": [
+        21,
+        6
+      ],
+      "response_data": {
+        "model": "qwen-turbo-latest",
+        "input_tokens": null,
+        "output_tokens": null
+      },
+      "self": "#/answer_details/4"
+    }
+  ],
+  "statistics": {
+    "total_questions": 5,
+    "error_count": 1,
+    "na_count": 0,
+    "success_count": 4
+  }
+}
